@@ -3,9 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>g.waite</title>
 <meta name="description" content="Gary Waite: Dallas.">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#0a0c0a">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://garywaite.net/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://garywaite.net/">
@@ -14,6 +17,7 @@
 <meta property="og:image" content="https://garywaite.net/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="g.waite::dfw_tx in green monospace on a near-black terminal background">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="g.waite">
 <meta name="twitter:description" content="Gary Waite: Dallas.">
@@ -21,6 +25,7 @@
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script src="/decode.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,15 +41,21 @@
 <body id="top">
 <a class="skip" href="#main">skip to content</a>
 <header class="mark">
-  <p>g.waite::dfw_tx<span class="cursor" aria-hidden="true"></span></p>
+  <p><span data-decode>g.waite::dfw_tx</span><span class="cursor" aria-hidden="true"></span></p>
 </header>
 
 <main id="main">
-  <h1>g.waite</h1>
-  <p class="lede">Dallas. I find the step where people stall, then fix the sentence or the code behind it.</p>
+  <div class="hero">
+    <p class="whois" aria-hidden="true"><span class="ps">$</span> whois g.waite --verbose</p>
+    <h1 data-decode>g.waite</h1>
+    <p class="lede">Dallas. I find the step where people stall, then fix the sentence or the code behind it.</p>
+  </div>
 
   <section aria-labelledby="notes">
-    <h2 id="notes">~/field_notes</h2>
+    <div class="sec-head">
+      <h2 id="notes" data-decode>~/field_notes</h2>
+      <span class="hash" aria-hidden="true">ZmllbGRfbm90ZXM=</span>
+    </div>
     <ul class="log">
       <li><span class="prompt" aria-hidden="true">&gt; </span><strong>explain the tool:</strong> What it does, when it helps, and what backs the claim.</li>
       <li><span class="prompt" aria-hidden="true">&gt; </span><strong>find the unanswered question:</strong> One change, tested at the step where people stop.</li>
@@ -53,11 +64,14 @@
   </section>
 
   <section aria-labelledby="contact">
-    <h2 id="contact">~/contact</h2>
+    <div class="sec-head">
+      <h2 id="contact" data-decode>~/contact</h2>
+      <span class="hash" aria-hidden="true">Y29udGFjdA==</span>
+    </div>
     <p class="links">
       <a href="mailto:gary@garywaite.net">gary@garywaite.net</a>
       <span class="sep" aria-hidden="true">·</span>
-      <a href="https://www.linkedin.com/in/garycwaite/" rel="me">linkedin</a>
+      <a href="https://www.linkedin.com/in/garycwaite/" rel="me noopener">linkedin</a>
     </p>
   </section>
 </main>
