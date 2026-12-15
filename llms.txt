@@ -1,0 +1,20 @@
+# g.waite
+
+> Gary Waite, Dallas. I find the step where people stall, then fix the sentence or the code behind it.
+
+garywaite.net is a single-page personal site. This file mirrors its text.
+
+## Field notes
+
+- explain the tool: What it does, when it helps, and what backs the claim.
+- find the unanswered question: One change, tested at the step where people stop.
+- check the live page: Real devices. Every link clicked.
+
+## Contact
+
+- [Email](mailto:gary@garywaite.net): gary@garywaite.net
+- [LinkedIn](https://www.linkedin.com/in/garycwaite/): /in/garycwaite
+
+## Site
+
+- [Home](https://garywaite.net/): the page itself
