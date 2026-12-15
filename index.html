@@ -2,344 +2,69 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gary Waite | Sites, Apps &amp; AI-Assisted Workflows</title>
-<meta name="description" content="Gary Waite builds and maintains sites, apps and AI-assisted workflows. Read how he keeps software patched and tests the steps people rely on.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>g.waite</title>
+<meta name="description" content="Gary Waite: Dallas.">
+<meta name="theme-color" content="#0b0b0b">
 <link rel="canonical" href="https://garywaite.net/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://garywaite.net/">
-<meta property="og:title" content="Gary Waite | Sites, Apps &amp; AI-Assisted Workflows">
-<meta property="og:description" content="Gary Waite builds and maintains sites, apps and AI-assisted workflows. Read how he keeps software patched and tests the steps people rely on.">
+<meta property="og:title" content="g.waite">
+<meta property="og:description" content="Gary Waite: Dallas.">
 <meta property="og:image" content="https://garywaite.net/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gary Waite | Sites, Apps &amp; AI-Assisted Workflows">
-<meta name="twitter:description" content="Gary Waite builds and maintains sites, apps and AI-assisted workflows. Read how he keeps software patched and tests the steps people rely on.">
+<meta name="twitter:title" content="g.waite">
+<meta name="twitter:description" content="Gary Waite: Dallas.">
 <meta name="twitter:image" content="https://garywaite.net/og.png">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gary Waite",
   "url": "https://garywaite.net/",
-  "description": "Gary Waite builds and maintains sites, apps and AI-assisted workflows. Read how he keeps software patched and tests the steps people rely on.",
-  "knowsAbout": ["product planning", "web development", "application maintenance", "AI-assisted workflows", "technical copywriting"],
-  "sameAs": [
-    "https://www.linkedin.com/in/garycwaite/",
-    "https://github.com/WaiteSolutions",
-    "https://about.me/waitesolutions"
-  ]
+  "email": "mailto:gary@garywaite.net",
+  "homeLocation": { "@type": "Place", "name": "Dallas, TX" },
+  "sameAs": ["https://www.linkedin.com/in/garycwaite/"]
 }
 </script>
-<script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root {
-  color-scheme: dark;
-  --bg: #0a0d0b;
-  --panel: #111914;
-  --ink: #dce8df;
-  --muted: #a5b7aa;
-  --line: #304339;
-  --signal: #9ce9bb;
-  --amber: #e5bd7b;
-  --gutter: clamp(16px, 5vw, 40px);
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font: 400 1rem/1.7 "JetBrains Mono", ui-monospace, monospace;
-}
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 3;
-  background: repeating-linear-gradient(0deg, #0000000b 0 1px, transparent 1px 4px);
-}
-::selection { background: var(--signal); color: var(--bg); }
-a { color: var(--signal); text-underline-offset: .25em; overflow-wrap: anywhere; }
-a:hover { color: var(--ink); }
-:focus-visible { outline: 2px solid var(--signal); outline-offset: 4px; }
-.wrap { width: min(100%, 890px); margin-inline: auto; padding-inline: var(--gutter); }
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  border-bottom: 1px solid var(--line);
-  background: var(--bg);
-}
-.nav-in, .nav-links, .actions, .foot-in { display: flex; flex-wrap: wrap; align-items: center; }
-.nav-in, .foot-in { justify-content: space-between; gap: 4px 20px; }
-.nav-in { padding-block: 8px; }
-.nav-links { gap: 0 clamp(10px, 3vw, 24px); }
-nav a { display: block; padding-block: 8px; text-decoration: none; }
-.brand, .nav-links, .label, .prompt, .status, footer { font-size: .8125rem; }
-.nav-links a { color: var(--muted); }
-.nav-links a:hover { color: var(--signal); }
-header, section { scroll-margin-top: 7rem; }
-header { padding-block: clamp(54px, 12vw, 154px) clamp(52px, 8vw, 92px); }
-section { padding-block: clamp(46px, 8vw, 78px); border-top: 1px solid var(--line); }
-h1, h2, h3, p { margin: 0; }
-h1, h2 { line-height: 1.15; letter-spacing: -.045em; overflow-wrap: anywhere; }
-h1 { font-size: clamp(1.9rem, 5.3vw, 3.6rem); max-width: 30ch; }
-h1 .decode { color: inherit; text-shadow: -1px 0 #9ce9bb55, 1px 0 #e5bd7b55; }
-h1 .decode[data-scramble] { color: transparent; text-shadow: none; }
-header .prompt { margin-bottom: clamp(20px, 5vw, 42px); }
-h2 { font-size: clamp(1.75rem, 4.8vw, 2.55rem); margin-bottom: 22px; }
-.lead { color: var(--ink); margin-top: 24px; font-size: clamp(1rem, 2.4vw, 1.175rem); max-width: 59ch; }
-.lead strong { color: var(--signal); font-weight: 500; }
-.label, .prompt { color: var(--muted); margin-bottom: 14px; }
-.label { letter-spacing: .075em; text-transform: uppercase; }
-.prompt b, .label b, .status { color: var(--signal); }
-.cursor {
-  display: inline-block;
-  width: .6em;
-  height: 1em;
-  margin-inline-start: .25em;
-  vertical-align: -.13em;
-  background: var(--signal);
-  animation: cursor 1.2s steps(1) 3;
-}
-@keyframes cursor { 50% { opacity: .25; } }
-.decode { position: relative; display: inline-block; color: var(--signal); }
-.decode[data-scramble] { color: transparent; }
-.decode[data-scramble]::after {
-  content: attr(data-scramble) / "";
-  position: absolute;
-  inset: 0;
-  color: var(--signal);
-  opacity: .75;
-}
-.story { max-width: 66ch; color: var(--muted); }
-.story + .story { margin-top: 14px; }
-.story strong { color: var(--ink); font-weight: 500; }
-.actions { gap: 10px 20px; margin-top: 28px; }
-.button {
-  display: inline-block;
-  padding: 10px 15px;
-  border: 1px solid var(--signal);
-  border-radius: 3px;
-  background: var(--signal);
-  color: var(--bg);
-  font-weight: 700;
-  text-decoration: none;
-}
-.button:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-.actions .button { background: transparent; color: var(--signal); font-weight: 500; }
-.actions .button:hover { background: var(--signal); color: var(--bg); }
-.actions .button.secondary { border-color: var(--line); color: var(--muted); }
-.actions .button.secondary:hover { color: var(--bg); }
-.dossier, .contact-links { margin: 28px 0 0; }
-.dossier div, .contact-links div {
-  display: grid;
-  grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr);
-  gap: 2px 18px;
-  padding: 10px 0;
-  border-top: 1px dashed var(--line);
-}
-dt { color: var(--muted); }
-dd { margin: 0; overflow-wrap: anywhere; }
-.dossier, .contact-links { font-size: .875rem; }
-.log { margin-top: 26px; }
-.tx {
-  margin-block: 10px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: var(--panel);
-  transition: border-color .18s, background-color .18s;
-}
-.tx:hover, .tx:focus-within, .tx[open] { border-color: #638b73; background: #152119; }
-.tx summary {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr) max-content 1ch;
-  grid-template-areas: "id title class toggle";
-  align-items: baseline;
-  gap: 2px 14px;
-  padding: 14px 16px;
-  cursor: pointer;
-  list-style: none;
-}
-.tx summary::-webkit-details-marker { display: none; }
-.tx summary::after { content: "+" / ""; grid-area: toggle; color: var(--signal); }
-.tx[open] summary::after { content: "−" / ""; }
-.id { grid-area: id; color: var(--signal); }
-.tx-title { grid-area: title; font-weight: 700; overflow-wrap: anywhere; }
-.cls { grid-area: class; color: var(--muted); }
-.id, .cls, .payload, .log-note { font-size: .8125rem; }
-.tx-body { margin-inline: 16px; padding-block: 14px 16px; border-top: 1px dashed var(--line); }
-.tx-body p { color: var(--muted); }
-.payload { display: block; margin-top: 12px; color: var(--amber); }
-.log-note { color: var(--muted); margin-top: 16px; }
-.log-note b { color: var(--amber); font-weight: 500; }
-.mat { background: #101813; }
-.insights { margin: 22px 0 0; padding: 0; list-style: none; }
-.insights li { padding: 16px 0; border-top: 1px dashed var(--line); }
-.insights h3 { font-size: 1rem; margin-bottom: 4px; }
-.insights h3::before { content: "▸ " / ""; color: var(--amber); }
-.term { margin-top: 24px; padding: clamp(14px, 4vw, 24px); border: 1px solid var(--line); background: var(--panel); border-radius: 4px; }
-footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 22px; }
-@media (max-width: 550px) {
-  .tx summary {
-    grid-template-columns: max-content minmax(0, 1fr) 1ch;
-    grid-template-areas: "id class toggle" "title title title";
-    gap: 3px 12px;
-  }
-}
-@media (max-width: 400px) {
-  .dossier div, .contact-links div { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .cursor { animation: none; }
-  .tx { transition: none; }
-  .decode[data-scramble] { color: var(--signal); }
-  h1 .decode[data-scramble] { color: var(--ink); }
-  .decode[data-scramble]::after { content: none; }
-}
-</style>
 </head>
-<body>
-<nav aria-label="Primary">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top">g.waite::dfw_tx</a>
-    <div class="nav-links">
-      <a href="#signal">Method</a>
-      <a href="#transmissions">Field notes</a>
-      <a href="#mat">Coaching</a>
-      <a href="#channel">Contact</a>
-    </div>
-  </div>
-</nav>
-
-<header id="top">
-  <div class="wrap">
-    <h1>I build sites, apps and AI-assisted workflows.</h1>
-    <p class="lead">I stay with what I ship. I keep software patched, test the steps people rely on and decide where AI output needs a human check.</p>
-    <p class="lead"><strong>I write the one honest sentence that makes a stranger act.</strong></p>
-    <div class="actions">
-      <a class="button" href="#transmissions"><span aria-hidden="true">&gt;</span> Field notes</a>
-      <a class="button secondary" href="https://github.com/WaiteSolutions/garywaite">Site source <span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
+<body id="top">
+<a class="skip" href="#main">skip to content</a>
+<header class="mark">
+  <p>g.waite::dfw_tx<span class="cursor" aria-hidden="true"></span></p>
 </header>
 
-<main>
-  <section id="signal">
-    <div class="wrap">
-      <h2>How I work.</h2>
-      <p class="story">Before I change a page, I try to use it. Sometimes the fix is a sentence. Sometimes it’s the code behind the button.</p>
-    </div>
+<main id="main">
+  <h1>g.waite</h1>
+  <p class="lede">Dallas. I find the step where people stall, then fix the sentence or the code behind it.</p>
+
+  <section aria-labelledby="notes">
+    <h2 id="notes">~/field_notes</h2>
+    <ul class="log">
+      <li><span class="prompt" aria-hidden="true">&gt; </span><strong>explain the tool:</strong> What it does, when it helps, and what backs the claim.</li>
+      <li><span class="prompt" aria-hidden="true">&gt; </span><strong>find the unanswered question:</strong> One change, tested at the step where people stop.</li>
+      <li><span class="prompt" aria-hidden="true">&gt; </span><strong>check the live page:</strong> Real devices. Every link clicked.</li>
+    </ul>
   </section>
 
-  <section id="transmissions">
-    <div class="wrap">
-      <p class="label"><b>02</b> / work log</p>
-      <h2>Field notes.</h2>
-      <p><small>By Gary Waite</small></p>
-      <div class="log">
-        <details class="tx">
-          <summary><span class="id">01</span><span class="tx-title">Explain the tool</span><span class="cls">technical writing</span></summary>
-          <div class="tx-body">
-            <p>Say what it does, when it helps and what backs up the claim.</p>
-          </div>
-        </details>
-        <details class="tx">
-          <summary><span class="id">02</span><span class="tx-title">Find the unanswered question</span><span class="cls">product decisions</span></summary>
-          <div class="tx-body">
-            <p>When a shopper stalls, I look for the question the page leaves open. I test one change at that step.</p>
-          </div>
-        </details>
-        <details class="tx">
-          <summary><span class="id">03</span><span class="tx-title">Check the live page</span><span class="cls">web development</span></summary>
-          <div class="tx-body">
-            <p>A button label can read well in a draft and wrap awkwardly on a phone. I open the page and follow the link.</p>
-            <span class="payload"><a href="https://github.com/WaiteSolutions/garywaite">View this site’s source</a></span>
-          </div>
-        </details>
-      </div>
-      <p class="log-note">I publish samples and results once they’re verified and cleared to share.</p>
-    </div>
-  </section>
-
-  <section id="mat" class="mat">
-    <div class="wrap">
-      <p class="label"><b>03</b> / community</p>
-      <h2>Off the clock.</h2>
-      <p class="story">I coach youth wrestling. I watch a rep, give one adjustment and stay for the next attempt.</p>
-    </div>
-  </section>
-
-  <section id="channel">
-    <div class="wrap">
-      <p class="label"><b>04</b> / contact</p>
-      <h2>Elsewhere.</h2>
-      <div class="term">
-        <dl class="contact-links">
-          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/garycwaite/">/in/garycwaite</a></dd></div>
-          <div><dt>GitHub</dt><dd><a href="https://github.com/WaiteSolutions">WaiteSolutions</a></dd></div>
-          <div><dt>About.me</dt><dd><a href="https://about.me/waitesolutions">/waitesolutions</a></dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:gary@garywaite.net">gary@garywaite.net</a></dd></div>
-        </dl>
-      </div>
-    </div>
+  <section aria-labelledby="contact">
+    <h2 id="contact">~/contact</h2>
+    <p class="links">
+      <a href="mailto:gary@garywaite.net">gary@garywaite.net</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="https://www.linkedin.com/in/garycwaite/" rel="me">linkedin</a>
+    </p>
   </section>
 </main>
 
 <footer>
-  <div class="wrap foot-in">
-    <span>Gary Waite</span>
-    <a href="#top">↑ Return to top</a>
-  </div>
+  <span>gary waite // dfw</span>
+  <a href="#top" class="top">↑ top</a>
 </footer>
-
-<script>
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-  if ('IntersectionObserver' in window) {
-    const glyphs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%+=';
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const word = entry.target;
-        observer.unobserve(word);
-        if (motion.matches) continue;
-
-        const plaintext = word.textContent;
-        const start = performance.now();
-
-        function decode(now) {
-          if (motion.matches || now - start >= 320) {
-            delete word.dataset.scramble;
-            return;
-          }
-
-          const visible = Math.floor((now - start) / 320 * plaintext.length);
-          word.dataset.scramble = Array.from(plaintext, (char, index) => {
-            if (index < visible || !/[a-z]/i.test(char)) return char;
-            return glyphs[Math.floor(Math.random() * glyphs.length)];
-          }).join('');
-          setTimeout(() => requestAnimationFrame(decode), 45);
-        }
-
-        requestAnimationFrame(decode);
-      }
-    });
-
-    document.querySelectorAll('.decode').forEach((word) => observer.observe(word));
-  }
-</script>
 </body>
 </html>
