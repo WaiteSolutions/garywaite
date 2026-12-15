@@ -7,7 +7,7 @@
   --head: #e6efe6;
   --dim: #8b988b;     /* secondary, ~6.3:1 */
   --faint: #283028;   /* rules & decoration only, not text-bearing */
-  --hash: #4d584d;    /* decorative, aria-hidden */
+  --hash: #747f74;    /* decorative, aria-hidden; ~4.7:1 so it still passes AA */
   --key: #7fe0a8;     /* phosphor mint, ~12:1 */
   --mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular,
           Menlo, Consolas, "Liberation Mono", monospace;
