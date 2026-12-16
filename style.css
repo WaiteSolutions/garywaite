@@ -186,7 +186,7 @@ footer {
   opacity: 0.6;
 }
 .skyline .windows { fill: var(--bg); }
-footer .top { align-self: flex-start; white-space: nowrap; }
+footer .src { align-self: flex-start; white-space: nowrap; }
 
 ::selection { background: var(--key); color: var(--bg); }
 
@@ -203,7 +203,7 @@ footer .top { align-self: flex-start; white-space: nowrap; }
 
 @media print {
   :root { color-scheme: light; --bg: #fff; --ink: #000; --head: #000; --dim: #000; --key: #000; }
-  body::before, body::after, .cursor, .skip, .hash, .skyline, .top { display: none; }
+  body::before, body::after, .cursor, .skip, .hash, .skyline { display: none; }
   body { max-width: none; min-height: 0; padding: 0; }
   h1 { text-shadow: none; }
   a[href^="mailto:"]::after, a[href^="http"]::after { content: " (" attr(href) ")"; }
