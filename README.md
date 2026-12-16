@@ -1,20 +1,31 @@
 # garywaite
 
-[garywaite.net](https://garywaite.net/) is the personal site of Gary Waite.
+`0 deps · 0 builds · 0 trackers · ~12 KB`
 
-## Local preview
+<p>
+  <a href="docs/screenshots/v1.2/1440.png"><img src="docs/screenshots/v1.2/1440.png" alt="garywaite.net on desktop" height="320"></a>
+  <a href="docs/screenshots/v1.2/390.png"><img src="docs/screenshots/v1.2/390.png" alt="garywaite.net on mobile" height="320"></a>
+</p>
 
-From the repository root, run `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/).
+```
+$ whois garywaite.net
+personal site of Gary Waite · dallas · https://garywaite.net/
 
-- [`index.html`](index.html): the page.
-- [`404.html`](404.html): the missing-page response.
-- [`style.css`](style.css): the encrypted terminal theme.
-- [`decode.js`](decode.js): the heading decode effect. The text is in the HTML, so the page reads fine without it, and it is skipped under `prefers-reduced-motion`.
-- [`vercel.json`](vercel.json): security headers and one-hour caching for static assets.
-- [`llms.txt`](llms.txt): the identity sentence and contact details.
+$ ls
+index.html    the page
+404.html      the missing page
+style.css     the terminal theme
+decode.js     heading decode; text is in the HTML, skipped under reduced motion
+vercel.json   security headers, one-hour caching for static assets
+llms.txt      who and how to reach, in one line, for machines
 
-[Mobile](docs/screenshots/v1.1/390.png) and [desktop](docs/screenshots/v1.1/1440.png) screenshots for v1.1.
+$ serve
+python3 -m http.server 8000    # then open localhost:8000
+
+$ deploy
+git push origin main           # Vercel deploys from main
+```
 
 No build step, no package install, no third-party requests.
 
-The site is hosted on Vercel and deploys from `main`.
+that was the verbose version.
