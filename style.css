@@ -85,6 +85,8 @@ main {
   display: flex;
   flex-direction: column;
   gap: clamp(1.25rem, 4vh, 2.25rem);
+  /* Leave room for the skyline above the footer on short screens. */
+  padding-bottom: max(0px, 2rem - 4vh);
 }
 
 .whois {
@@ -155,7 +157,9 @@ a:focus-visible {
   border-radius: 1px;
 }
 
+section[aria-labelledby="contact"] p { text-wrap: balance; }
 .dossier {
+  margin-top: 0.75rem;
   list-style: none;
   padding: 0;
   display: grid;
@@ -163,7 +167,7 @@ a:focus-visible {
 }
 .dossier li {
   display: grid;
-  grid-template-columns: 12ch 1fr;
+  grid-template-columns: clamp(10ch, 100% - 20ch, 12ch) 1fr;
   align-items: baseline;
 }
 .dossier .k {
@@ -190,15 +194,25 @@ a:focus-visible {
 .skip:focus { top: 1rem; }
 
 footer {
+  position: relative;
   margin-top: auto;
   padding-top: 0.75rem;
   border-top: 1px dashed var(--faint);
   display: flex;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 1ch;
   font-size: 0.8125rem;
   color: var(--dim);
 }
+.skyline {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  color: var(--key);
+  opacity: 0.6;
+}
+.skyline .windows { fill: var(--bg); }
+footer .top { align-self: flex-start; white-space: nowrap; }
 footer .top::before { content: none; }
 
 ::selection { background: var(--key); color: var(--bg); }
@@ -211,11 +225,11 @@ footer .top::before { content: none; }
 }
 
 @media (forced-colors: active) {
-  body::before, body::after, .cursor { display: none; }
+  body::before, body::after, .cursor, .skyline { display: none; }
 }
 
 @media print {
-  body::before, body::after, .cursor, .skip, .whois, .hash { display: none; }
+  body::before, body::after, .cursor, .skip, .whois, .hash, .skyline { display: none; }
   body { color: #000; background: #fff; max-width: none; }
   a { color: #000; }
   a[href^="mailto:"]::after, a[href^="http"]::after { content: " (" attr(href) ")"; }
