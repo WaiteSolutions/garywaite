@@ -4,6 +4,15 @@
    Skipped entirely under prefers-reduced-motion. */
 (() => {
   "use strict";
+  // Derive the decorative Base64 suffix from each ASCII path.
+  for (const heading of document.querySelectorAll(".sec-head h2")) {
+    const hash = document.createElement("span");
+    hash.className = "hash";
+    hash.setAttribute("aria-hidden", "true");
+    hash.textContent = btoa(heading.textContent.slice(2));
+    heading.after(hash);
+  }
+
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&$@?+=<>/\\█▓▒░";
