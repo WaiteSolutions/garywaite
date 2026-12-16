@@ -154,26 +154,8 @@ a:focus-visible {
 }
 
 section[aria-labelledby="contact"] p { text-wrap: balance; }
-.dossier {
-  margin-top: 0.75rem;
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 0.25rem;
-}
-.dossier a {
-  display: grid;
-  grid-template-columns: 10ch minmax(0, 1fr);
-  column-gap: 1ch;
-  align-items: baseline;
-  overflow-wrap: anywhere;
-}
-.dossier span {
-  display: flex;
-  justify-content: space-between;
-  color: var(--dim);
-}
-.dossier span::after { content: "→" / ""; }
+.mailto { margin-top: 0.75rem; }
+.mailto a { text-shadow: 0 0 10px rgba(127, 224, 168, 0.35); }
 
 .skip {
   position: absolute;
@@ -224,6 +206,5 @@ footer .top { align-self: flex-start; white-space: nowrap; }
   body::before, body::after, .cursor, .skip, .hash, .skyline, .top { display: none; }
   body { max-width: none; min-height: 0; padding: 0; }
   h1 { text-shadow: none; }
-  .dossier a { display: inline; }
   a[href^="mailto:"]::after, a[href^="http"]::after { content: " (" attr(href) ")"; }
 }
