@@ -11,6 +11,12 @@
         { "key": "Strict-Transport-Security", "value": "max-age=63072000" },
         { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" }
       ]
+    },
+    {
+      "source": "/:asset*.(css|js|png|svg)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+      ]
     }
   ]
 }
