@@ -163,12 +163,17 @@ section[aria-labelledby="contact"] p { text-wrap: balance; }
 }
 .dossier a {
   display: grid;
-  grid-template-columns: 8ch 1ch minmax(0, 1fr);
+  grid-template-columns: 10ch minmax(0, 1fr);
   column-gap: 1ch;
   align-items: baseline;
   overflow-wrap: anywhere;
 }
-.dossier span { color: var(--dim); }
+.dossier span {
+  display: flex;
+  justify-content: space-between;
+  color: var(--dim);
+}
+.dossier span::after { content: "→" / ""; }
 
 .skip {
   position: absolute;
